@@ -16,7 +16,7 @@
     "eslint-plugin-no-unsanitized": "^4.1.0",
     "eslint-plugin-security": "^3.0.0",
     "eslint-plugin-sonarjs": "^3.0.0",
-    "picomatch": "^4.0.2"
+    "picomatch": "^4.0.5"
   },
   "devDependencies": {
     "jscpd": "^4.0.5",
