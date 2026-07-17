@@ -11,12 +11,12 @@
   "dependencies": {
     "@pr-review-insight/core": "0.1.0",
     "@typescript-eslint/parser": "^8.40.0",
-    "eslint": "^9.30.0",
+    "eslint": "^9.39.5",
     "eslint-plugin-jsx-a11y": "^6.10.0",
     "eslint-plugin-no-unsanitized": "^4.1.0",
     "eslint-plugin-security": "^3.0.0",
     "eslint-plugin-sonarjs": "^3.0.0",
-    "picomatch": "^4.0.2"
+    "picomatch": "^4.0.5"
   },
   "devDependencies": {
     "jscpd": "^4.0.5",
