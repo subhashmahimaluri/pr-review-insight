@@ -9,7 +9,7 @@
     "build": "tsc -b"
   },
   "dependencies": {
-    "picomatch": "^4.0.2",
+    "picomatch": "^4.0.5",
     "zod": "^3.24.0"
   }
 }
